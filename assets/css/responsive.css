@@ -1,0 +1,361 @@
+/* ===== RESPONSIVE STYLES ===== */
+
+@media (max-width: 1200px) {
+  .container { max-width: 960px; }
+  .hero-title { font-size: 2.8rem; }
+}
+
+@media (max-width: 1024px) {
+  .container { max-width: 720px; }
+  
+  .nav-menu {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: flex;
+  }
+
+  .header-actions .btn-primary {
+    display: none;
+  }
+
+  .hero .container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image-wrapper {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .work-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container { max-width: 100%; padding: 0 20px; }
+  
+  .header {
+    padding: 12px 0;
+  }
+
+  .header.scrolled {
+    padding: 8px 0;
+  }
+
+  .nav-menu a {
+    font-size: 0.9rem;
+  }
+
+  .logo-text {
+    font-size: 0.95rem;
+  }
+
+  .logo-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 120px 0 60px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-stats {
+    gap: 24px;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .section-header {
+    margin-bottom: 40px;
+  }
+
+  .section-description {
+    font-size: 1rem;
+  }
+
+  .section-label {
+    font-size: 0.85rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .work-steps {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .stat-card .number {
+    font-size: 2.2rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-card {
+    height: 250px;
+  }
+
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .testimonial-card {
+    padding: 24px;
+  }
+
+  .faq-question {
+    font-size: 0.95rem;
+    padding: 16px 20px;
+  }
+
+  .faq-answer-inner {
+    padding: 0 20px 16px;
+    font-size: 0.9rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+
+  .footer h4 {
+    margin-bottom: 16px;
+  }
+
+  .cta-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .cta-section p {
+    font-size: 1rem;
+  }
+
+  .page-banner {
+    padding: 120px 0 60px;
+  }
+
+  .page-banner h1 {
+    font-size: 2rem;
+  }
+
+  .page-banner p {
+    font-size: 1rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-buttons {
+    bottom: 16px;
+  }
+
+  .float-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 0 12px; }
+  
+  .hero-title {
+    font-size: 1.7rem;
+  }
+
+  .hero-badge {
+    font-size: 0.8rem;
+    padding: 6px 16px;
+  }
+
+  .section-title {
+    font-size: 1.7rem;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .service-card {
+    padding: 28px 20px;
+  }
+
+  .product-content {
+    padding: 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .page-banner h1 {
+    font-size: 1.7rem;
+  }
+
+  .cta-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 1.5rem;
+  }
+
+  .hero-buttons .btn {
+    font-size: 0.85rem;
+    padding: 10px 20px;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* ===== RTL SPECIFIC ===== */
+[dir="rtl"] .hero-buttons,
+[dir="rtl"] .hero-stats,
+[dir="rtl"] .footer-social {
+  direction: rtl;
+}
+
+[dir="rtl"] .service-link svg {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] .breadcrumb {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .partners-track {
+  direction: ltr;
+}
+
+/* ===== DARK MODE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  [data-theme="dark"] {
+    .header.scrolled {
+      background: rgba(2, 6, 23, 0.95);
+    }
+  }
+}
+
+/* ===== SMOOTH TRANSITIONS FOR MOBILE MENU ===== */
+@media (max-width: 1024px) {
+  .mobile-nav a {
+    font-size: 1.1rem;
+    padding: 12px 0;
+  }
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+  .header, .footer, .floating-buttons, .hero-scroll-indicator { display: none !important; }
+  body { font-size: 12pt; }
+  .section { padding: 20px 0; }
+}

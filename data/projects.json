@@ -1,0 +1,52 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title_ar": "مجمع تجاري القاهرة",
+      "title_en": "Cairo Commercial Complex",
+      "category": "تجاري",
+      "image": "project-1.jpg",
+      "desc_ar": "تجهيز مجمع تجاري ضخم بـ 6 مصاعد ركاب ومصعدين للبضائع"
+    },
+    {
+      "id": 2,
+      "title_ar": "مستشفى السلام الدولي",
+      "title_en": "Peace International Hospital",
+      "category": "صحي",
+      "image": "project-2.jpg",
+      "desc_ar": "تركيب 8 مصاعد طبية مجهزة بأحدث أنظمة الطوارئ في مستشفى السلام الدولي"
+    },
+    {
+      "id": 3,
+      "title_ar": "فندق الهيلتون القاهرة",
+      "title_en": "Hilton Cairo",
+      "category": "فندقي",
+      "image": "project-3.jpg",
+      "desc_ar": "توريد وتركيب 10 مصاعد فاخرة لفندق الهيلتون بالعاصمة"
+    },
+    {
+      "id": 4,
+      "title_ar": "مدينة المعرفة",
+      "title_en": "Knowledge City",
+      "category": "تعليمي",
+      "image": "project-4.jpg",
+      "desc_ar": "مشروع مدينة المعرفة يشمل 15 مصعد بانوراما و 4 سلالم كهربائية"
+    },
+    {
+      "id": 5,
+      "title_ar": "برجAffald الإداري",
+      "title_en": "Affald Administrative Tower",
+      "category": "إداري",
+      "image": "project-5.jpg",
+      "desc_ar": "تجهيز برجAffald الإداري بـ 8 مصاعد ركاب عالية السرعة"
+    },
+    {
+      "id": 6,
+      "title_ar": "مساكن الفاخرة الشيخ زايد",
+      "title_en": "Sheikh Zayed Luxury Residences",
+      "category": "سكني",
+      "image": "project-6.jpg",
+      "desc_ar": "توريد وتركيب مصاعد فلل فاخرة لمساكن الشيخ زايد الجديدة"
+    }
+  ]
+}

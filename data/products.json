@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name_ar": "مصاعد الركاب",
+      "name_en": "Passenger Elevators",
+      "slug": "product-passenger-elevator.html",
+      "desc_ar": "مصاعد ركاب مصممة لراحة وأمان الجميع بتصاميم عصرية ومساحات مريحة.",
+      "desc_en": "Passenger elevators designed for everyone's comfort and safety..."
+    },
+    {
+      "id": 2,
+      "name_ar": "المصاعد البانورامية",
+      "name_en": "Panorama Elevators",
+      "slug": "product-panorama-elevator.html",
+      "desc_ar": "تجربة فريحة مع إطلالة بانورامية ساحرة على المحيط من خلال زجاج مقوى وأسقف زجاجية.",
+      "desc_en": "A unique experience with a stunning panoramic view..."
+    },
+    {
+      "id": 3,
+      "name_ar": "مصاعد المستشفيات",
+      "name_en": "Hospital Elevators",
+      "slug": "product-hospital-elevator.html",
+      "desc_ar": "مصاعات طبية متخصصة تتوافق مع أعلى معايير النظافة والسلامة للمستشفيات والمنشآت الصحية.",
+      "desc_en": "Specialized medical elevators complying with highest hygiene standards..."
+    },
+    {
+      "id": 4,
+      "name_ar": "مصاعد الفلل",
+      "name_en": "Villa Elevators",
+      "slug": "product-villa-elevator.html",
+      "desc_ar": "حلول مصاعد خاصة للفلل والقصور، تجمع بين الفخامة والراحة والتصميم المخصص.",
+      "desc_en": "Private elevator solutions for villas combining luxury and comfort..."
+    },
+    {
+      "id": 5,
+      "name_ar": "مصاعد البضائع",
+      "name_en": "Freight Elevators",
+      "slug": "product-freight-elevator.html",
+      "desc_ar": "مصاعد قوية وحمل عالي مصممة لمواقع المستودعات والمصانع والأسواق التجارية.",
+      "desc_en": "Heavy-duty elevators designed for warehouses and factories..."
+    },
+    {
+      "id": 6,
+      "name_ar": "السلالم الكهربائية",
+      "name_en": "Escalators",
+      "slug": "product-escalator.html",
+      "desc_ar": "السلالم الكهربائية المتحركة بأحدث التقنيات للمطارات والمراكز التجارية والفنادق.",
+      "desc_en": "Moving escalators with latest technology for airports and malls..."
+    }
+  ]
+}

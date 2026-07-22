@@ -1,0 +1,34 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title_ar": "كيف تختار المصعد المناسب لمنزلك؟",
+      "title_en": "How to Choose the Right Elevator for Your Home",
+      "date": "2025-06-15",
+      "category": "نصائح",
+      "image": "blog-1.jpg",
+      "excerpt_ar": "دليل شامل لاختيار المصعد المناسب لمنزلك، مع مراعاة المساحة والاحتياجات والميزانية.",
+      "excerpt_en": "A comprehensive guide to choosing the right elevator for your home..."
+    },
+    {
+      "id": 2,
+      "title_ar": "أهمية الصيانة الدورية للمصاعد",
+      "title_en": "Importance of Periodic Elevator Maintenance",
+      "date": "2025-05-20",
+      "category": "صيانة",
+      "image": "blog-2.jpg",
+      "excerpt_ar": "اكتشف لماذا تعتبر الصيانة الدورية ضرورية لضمان السلامة وطول عمر المصعد.",
+      "excerpt_en": "Discover why periodic maintenance is essential for safety..."
+    },
+    {
+      "id": 3,
+      "title_ar": "أحدث تقنيات المصاعد في 2025",
+      "title_en": "Latest Elevator Technologies in 2025",
+      "date": "2025-04-10",
+      "category": "تقنية",
+      "image": "blog-3.jpg",
+      "excerpt_ar": "من الذكاء الاصطناعي إلى المصاعد بدون كابين، تعرف على أحدث ما توصلت إليه تكنولوجيا المصاعد.",
+      "excerpt_en": "From AI to cabin-less elevators, discover the latest in elevator technology..."
+    }
+  ]
+}

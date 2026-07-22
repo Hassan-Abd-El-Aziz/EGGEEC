@@ -1,0 +1,31 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "title_ar": "تركيب المصاعد",
+      "title_en": "Elevator Installation",
+      "slug": "service-installation.html",
+      "icon": "🔧",
+      "desc_ar": "فريقنا المتخصص ينفذ عمليات التركيب بأعلى معايير الجودة العالمية، مع الالتزام التام بالجدول الزمني المتفق عليه واعتماد أحدث التقنيات في مجال رفع الركاب والبضائع.",
+      "desc_en": "Our specialized team executes installations with the highest global quality standards..."
+    },
+    {
+      "id": 2,
+      "title_ar": "صيانة دورية",
+      "title_en": "Periodic Maintenance",
+      "slug": "service-maintenance.html",
+      "icon": "🛠️",
+      "desc_ar": "نقدم خدمات صيانة دورية شاملة تضمن التشغيل الآمن والمستمر لمصاعدكم، مع فريق فني متاح على مدار الساعة للرد على أي طارئ.",
+      "desc_en": "We provide comprehensive periodic maintenance services..."
+    },
+    {
+      "id": 3,
+      "title_ar": "تحديث المصاعد",
+      "title_en": "Modernization",
+      "slug": "service-modernization.html",
+      "icon": "⚡",
+      "desc_ar": "قم بتحديث مصاعدك القديمة بأحدث الأنظمة التكنولوجية لتحسين الأداء والأمان وتقليل استهلاك الطاقة والالتزام بالمعايير الجديدة.",
+      "desc_en": "Upgrade your old elevators with the latest technological systems..."
+    }
+  ]
+}
